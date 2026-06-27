@@ -1,0 +1,5 @@
+.DS_Store
+input/*
+!input/test.wav
+output/*
+!output/test.wav
